@@ -269,7 +269,8 @@
     \hfill
     \begin{minipage}[t]{0.55\textwidth}
       Выполнил:\\
-      Студент \cw@course \ курса группы \cw@group\\[1ex]
+      Студент \cw@course \ курса группы \cw@group\\
+      \cw@student\\[1ex]
 
       Дата регистрации КП\\[1ex]
       на кафедре: \rule{4cm}{0.4pt}\\[0.2cm]
@@ -308,11 +309,8 @@
     \par
   }
 
-  \vspace{1.0cm}
-
-  \begin{center}
-    \cw@cityyear
-  \end{center}
+  \vspace{0.5cm}
+  {\centering \cw@cityyear\par}
 
   \clearpage
   \end{singlespacing}
